@@ -129,4 +129,5 @@ bash ./tests/test_linux.sh
 | :--- | :--- |
 | **[`lehieira/My-Shell`](https://github.com/lehieira/My-Shell)** | Cấu hình Terminal hiện đại cho Windows & Linux/macOS |
 | **[`lehieira/My-Skill-Antigravity`](https://github.com/lehieira/My-Skill-Antigravity)** | Bộ cài thuần hệ sinh thái Antigravity (27 Global Skills + 7 Plugins + 10 Rules) |
-| **[`lehieira/WG-LTSC`](https://github.com/lehieira/WG-LTSC)** | Bộ CLI cài WinGet + Microsoft Store cho Windows 11 LTSC 2024 và công cụ `ms` (`sudo ms install`) |
+| **[`lehieira/WG-LTSC`](https://github.com/lehieira/WG-LTSC)** | Bộ CLI PowerShell thuần cài WinGet + Microsoft Store (2-Tier) cho Windows 11 LTSC 2024 |
+| **[`lehieira/ms-install`](https://github.com/lehieira/ms-install)** | Trình quản lý gói kiểu Linux cho `winget` & Microsoft Store (`sudo ms install`) |
