@@ -1,0 +1,44 @@
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Environment & Secrets (secret-leak-prevention)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
+# Local state, backups, logs & DBs (secret-leak-prevention)
+*.bak
+*.bak.*
+*.log
+*.reg
+*.sqlite
+*.sqlite3
+*.db
+*.csv
+*.xlsx
+*.xls
+*.sql
+*.dump
+*.jsonl
+logs/
+tmp/
+temp/
+backups/
+uploads/
+storage/
+user_data/
+exports/
+
+# Downloaded packages & archives
+*.msixbundle
+*.appx
+*.zip
+*.tar.gz
+
+# Test scratch outputs
+TestResults/
